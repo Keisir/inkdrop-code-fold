@@ -1,19 +1,21 @@
 {
-    "name": "code-fold",
-    "main": "./src/index",
-    "version": "2.0.0",
-    "type": "commonjs",
-    "description": "Code folding for the Markdown editor, with a fold gutter and quick commands to toggle, fold all, and unfold all.",
-    "keywords": [],
-    "repository": "https://github.com/Keisir/inkdrop-code-fold",
-    "license": "MIT",
-    "scripts": {
-        "format": "prettier --ignore-path .gitignore --write ."
-    },
-    "engines": {
-        "inkdrop": "^6.x"
-    },
-    "devDependencies": {
-        "prettier": "^3.0.2"
-    }
+  "name": "code-fold",
+  "version": "2.0.0",
+  "description": "Code folding for the Markdown editor, with a fold gutter and quick commands to toggle, fold all, and unfold all.",
+  "keywords": [],
+  "license": "MIT",
+  "repository": "https://github.com/Keisir/inkdrop-code-fold",
+  "type": "commonjs",
+  "main": "./src/index",
+  "scripts": {
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
+  },
+  "devDependencies": {
+    "oxfmt": "0.82.0"
+  },
+  "engines": {
+    "inkdrop": "^6.x"
+  },
+  "packageManager": "pnpm@12.26.0"
 }
