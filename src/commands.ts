@@ -1,12 +1,14 @@
-const { foldCode, unfoldCode, toggleFold, foldAll, unfoldAll } = require('@codemirror/language')
-const { EditorCommand } = require('./editorCommand')
+import { foldAll, foldCode, toggleFold, unfoldAll, unfoldCode } from '@codemirror/language'
+import type { EditorView } from '@codemirror/view'
+
+import { EditorCommand } from './editorCommand'
 
 class FoldCodeAction extends EditorCommand {
   constructor() {
     super('fold-code')
   }
 
-  run(editor) {
+  run(editor: EditorView) {
     return foldCode(editor)
   }
 }
@@ -16,7 +18,7 @@ class UnfoldCodeAction extends EditorCommand {
     super('unfold-code')
   }
 
-  run(editor) {
+  run(editor: EditorView) {
     return unfoldCode(editor)
   }
 }
@@ -26,7 +28,7 @@ class ToggleFoldCodeAction extends EditorCommand {
     super('toggle-fold')
   }
 
-  run(editor) {
+  run(editor: EditorView) {
     return toggleFold(editor)
   }
 }
@@ -36,7 +38,7 @@ class FoldAllAction extends EditorCommand {
     super('fold-all')
   }
 
-  run(editor) {
+  run(editor: EditorView) {
     return foldAll(editor)
   }
 }
@@ -46,12 +48,12 @@ class UnfoldAllAction extends EditorCommand {
     super('unfold-all')
   }
 
-  run(editor) {
+  run(editor: EditorView) {
     return unfoldAll(editor)
   }
 }
 
-module.exports = [
+export const commands: EditorCommand[] = [
   new FoldCodeAction(),
   new UnfoldCodeAction(),
   new ToggleFoldCodeAction(),
