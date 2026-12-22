@@ -16,6 +16,7 @@ A lightweight way to fold Markdown sections and fenced code blocks right inside 
 - <kbd>Ctrl</kbd>+<kbd>M</kbd> <kbd>Ctrl</kbd>+<kbd>9</kbd>: Unfold all (`code-fold:unfold-all`)
 
 Provided for compatibility with v1.x:
+
 - <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd> / <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>: Fold all (`code-fold:fold-all`)
 - <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> / <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd>: Unfold all (`code-fold:unfold-all`)
 
