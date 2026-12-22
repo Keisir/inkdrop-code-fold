@@ -1,6 +1,6 @@
 {
   "name": "code-fold",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Code folding for the Markdown editor, with a fold gutter and quick commands to toggle, fold all, and unfold all.",
   "keywords": [],
   "license": "MIT",
